@@ -1,0 +1,72 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Govt Exam Prep</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Roboto', sans-serif; margin:0; padding:0; background:#f0f4f8; }
+    header { background: linear-gradient(90deg, #1e3a8a, #2563eb); color:white; padding:20px; text-align:center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+    header h1 { margin:0; font-size:2em; }
+    header p { margin:5px 0 0 0; font-size:1.1em; }nav { display:flex; justify-content:center; flex-wrap:wrap; background:#1e40af; }
+nav a { color:white; margin:10px 20px; text-decoration:none; font-weight:bold; padding:8px 15px; border-radius:5px; transition:0.3s; }
+nav a:hover { background:#3b82f6; }
+
+section { padding:30px 20px; background:white; margin:20px auto; border-radius:12px; max-width:900px; box-shadow:0 4px 8px rgba(0,0,0,0.05); transition: transform 0.3s; }
+section:hover { transform: translateY(-5px); }
+h2 { color:#1e40af; margin-bottom:15px; }
+
+footer { text-align:center; padding:15px; background:#1e40af; color:white; font-size:0.9em; }
+
+.note-box { background:#eef2ff; padding:15px; margin:10px 0; border-left:5px solid #1e40af; cursor:pointer; border-radius:8px; transition:0.3s; }
+.note-box:hover { background:#dbeafe; transform: scale(1.02); }
+.note-content { display:none; padding:12px; margin-top:5px; background:#e0e7ff; border-radius:8px; animation: fadeIn 0.3s ease-in-out; }
+
+@keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+
+@media (max-width:600px){
+  nav a { margin:5px 10px; padding:6px 10px; }
+  section { padding:20px 10px; }
+}
+
+  </style>
+</head>
+<body><header>
+  <h1>Government Exam Preparation</h1>
+  <p>SSC | UPSC | Other Competitive Exams</p>
+</header><nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#notes">Notes</a>
+  <a href="#doubts">Doubts</a>
+</nav><section id="home">
+  <h2>Home / होम</h2>
+  <p>Welcome to our Government Exam preparation website. यहाँ आपको SSC, UPSC और अन्य परीक्षाओं के लिए उपयोगी स्टडी मटीरियल मिलेगा।</p>
+</section><section id="about">
+  <h2>About / हमारे बारे में</h2>
+  <p>This platform is created to help students preparing for government exams with simple notes and doubt support.</p>
+  <p>यह वेबसाइट सरकारी परीक्षाओं की तैयारी कर रहे छात्रों की मदद के लिए बनाई गई है।</p>
+</section><section id="notes">
+  <h2>Notes / नोट्स</h2>
+  <div class="note-box" onclick="toggleNote(this)">Indian Polity – Historical Background (जल्द आ रहा है)</div>
+  <div class="note-content">यहाँ आप Indian Polity – Historical Background के notes देख सकते हैं।</div>  <div class="note-box" onclick="toggleNote(this)">Indian Economy – Basics (Coming Soon)</div>
+  <div class="note-content">यहाँ Indian Economy के basic notes होंगे।</div>  <div class="note-box" onclick="toggleNote(this)">Maths – Time & Distance (जल्द जोड़ा जाएगा)</div>
+  <div class="note-content">Time & Distance के practice questions और solutions यहाँ होंगे।</div>
+</section><section id="doubts">
+  <h2>Doubts / सवाल पूछें</h2>
+  <p>आप अपने सवाल नीचे दिए गए WhatsApp / Email पर पूछ सकते हैं:</p>
+  <p><b>Email:</b> example@gmail.com</p>
+  <p><b>WhatsApp:</b> +91-XXXXXXXXXX</p>
+</section><footer>
+  <p>© 2026 Govt Exam Prep | All Rights Reserved</p>
+</footer><script>
+function toggleNote(elem) {
+  const content = elem.nextElementSibling;
+  if (content.style.display === 'block') {
+    content.style.display = 'none';
+  } else {
+    content.style.display = 'block';
+  }
+}
+</script></body>
+</html>
